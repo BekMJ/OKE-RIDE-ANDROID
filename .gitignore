@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+/build/
+app/build/
+
+# Android Studio
+.idea/
+*.iml
+captures/
+
+# Google Services
+app/google-services.json
+
+# MacOS
+.DS_Store
