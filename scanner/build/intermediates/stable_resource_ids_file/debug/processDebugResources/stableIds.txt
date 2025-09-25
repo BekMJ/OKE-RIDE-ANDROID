@@ -1,0 +1,11 @@
+com.okeride.android:id/performance = 0x7e020007
+com.okeride.android:id/fitStart = 0x7e020006
+com.okeride.android:styleable/PreviewView = 0x7e030000
+com.okeride.android:id/fitEnd = 0x7e020005
+com.okeride.android:id/compatible = 0x7e020000
+com.okeride.android:id/fillEnd = 0x7e020002
+com.okeride.android:id/fitCenter = 0x7e020004
+com.okeride.android:id/fillCenter = 0x7e020001
+com.okeride.android:id/fillStart = 0x7e020003
+com.okeride.android:attr/scaleType = 0x7e010001
+com.okeride.android:attr/implementationMode = 0x7e010000

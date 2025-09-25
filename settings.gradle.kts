@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "OKE Ride"
 include(":app")
+include(":scanner")

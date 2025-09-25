@@ -27,9 +27,7 @@ android {
                 "proguard-rules.pro"
             )
         }
-        debug {
-            isMinifyEnabled = false
-        }
+        debug { isMinifyEnabled = false }
     }
 
     buildFeatures { compose = true }
@@ -41,6 +39,8 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
+
+    dynamicFeatures += listOf(":scanner")
 }
 
 dependencies {
@@ -61,6 +61,7 @@ dependencies {
     implementation("androidx.navigation:navigation-compose:2.8.1")
 
     implementation("com.google.android.material:material:1.13.0")
+    implementation("androidx.legacy:legacy-support-v4:1.0.0")
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 
@@ -77,15 +78,10 @@ dependencies {
     implementation("com.google.android.gms:play-services-maps:19.0.0")
     implementation("com.google.android.gms:play-services-location:21.3.0")
     implementation("com.google.maps.android:maps-compose:4.3.3")
+    implementation("com.google.maps.android:android-maps-utils:3.8.2")
 
-    // CameraX for QR scanner
-    val camerax = "1.3.4"
-    implementation("androidx.camera:camera-camera2:$camerax")
-    implementation("androidx.camera:camera-lifecycle:$camerax")
-    implementation("androidx.camera:camera-view:$camerax")
-
-    // ML Kit Barcode Scanning (for QR)
-    implementation("com.google.mlkit:barcode-scanning:17.3.0")
+    // Play Core for on-demand install
+    implementation("com.google.android.play:feature-delivery:2.1.0")
 
     // Payments: Google Pay (Wallet)
     implementation("com.google.android.gms:play-services-wallet:19.4.0")

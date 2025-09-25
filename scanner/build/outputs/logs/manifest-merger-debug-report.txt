@@ -1,0 +1,221 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:1:1-20:12
+INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:1:1-20:12
+INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:1:1-20:12
+INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:1:1-20:12
+MERGED from [androidx.camera:camera-video:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/18f189e980c8163456b0c0e41e795d90/transformed/jetified-camera-video-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-view:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/f7b0581f1b8bd67fc52b83680410e7f6/transformed/jetified-camera-view-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/61d676552c5fdd4b6464e31114dca710/transformed/jetified-camera-lifecycle-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/07d1df5850bdbd22ecfdd943e0f8e7bd/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:17:1-36:12
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/91970094fcc29a4a01404d0586225e8b/transformed/jetified-barcode-scanning-common-17.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.mlkit:vision-interfaces:16.2.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/d8a9b708e1fd779d6687fcb905f85307/transformed/jetified-vision-interfaces-16.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/950e9a51e5a87f430fa7ab8a7eacdf73/transformed/jetified-transport-api-2.2.1/AndroidManifest.xml:15:1-22:12
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/f6ca41a9e0442acc7489639c9d549ce8/transformed/jetified-firebase-encoders-json-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/ee4e7e59a97ce98acdbcc196db0ca5c7/transformed/exifinterface-1.3.2/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/039b3ba2b9b0df597c4d543cce59a5a5/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml
+	xmlns:dist
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:2:5-61
+	android:versionCode
+		INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:1:11-69
+dist:module
+ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:4:5-9:19
+	dist:instant
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:4:18-38
+	dist:title
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:4:39-80
+dist:delivery
+ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:5:9-7:25
+dist:on-demand
+ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:6:13-31
+dist:fusing
+ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:8:9-44
+	dist:include
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:8:22-41
+application
+ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:11:5-17:19
+INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:11:5-17:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/07d1df5850bdbd22ecfdd943e0f8e7bd/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/07d1df5850bdbd22ecfdd943e0f8e7bd/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/039b3ba2b9b0df597c4d543cce59a5a5/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/039b3ba2b9b0df597c4d543cce59a5a5/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+	android:extractNativeLibs
+		INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml
+activity#com.okeride.android.scanner.QRScannerActivity
+ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:12:9-16:52
+	android:screenOrientation
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:16:13-49
+	android:exported
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:14:13-36
+	android:theme
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:15:13-72
+	android:name
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:13:13-46
+uses-permission#android.permission.CAMERA
+ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:19:5-65
+	android:name
+		ADDED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml:19:22-62
+uses-sdk
+INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml
+INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml
+MERGED from [androidx.camera:camera-video:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/18f189e980c8163456b0c0e41e795d90/transformed/jetified-camera-video-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/18f189e980c8163456b0c0e41e795d90/transformed/jetified-camera-video-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/f7b0581f1b8bd67fc52b83680410e7f6/transformed/jetified-camera-view-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/f7b0581f1b8bd67fc52b83680410e7f6/transformed/jetified-camera-view-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/61d676552c5fdd4b6464e31114dca710/transformed/jetified-camera-lifecycle-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/61d676552c5fdd4b6464e31114dca710/transformed/jetified-camera-lifecycle-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/07d1df5850bdbd22ecfdd943e0f8e7bd/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/07d1df5850bdbd22ecfdd943e0f8e7bd/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/91970094fcc29a4a01404d0586225e8b/transformed/jetified-barcode-scanning-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/91970094fcc29a4a01404d0586225e8b/transformed/jetified-barcode-scanning-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.2.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/d8a9b708e1fd779d6687fcb905f85307/transformed/jetified-vision-interfaces-16.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.2.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/d8a9b708e1fd779d6687fcb905f85307/transformed/jetified-vision-interfaces-16.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/950e9a51e5a87f430fa7ab8a7eacdf73/transformed/jetified-transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/950e9a51e5a87f430fa7ab8a7eacdf73/transformed/jetified-transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/f6ca41a9e0442acc7489639c9d549ce8/transformed/jetified-firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/f6ca41a9e0442acc7489639c9d549ce8/transformed/jetified-firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/ee4e7e59a97ce98acdbcc196db0ca5c7/transformed/exifinterface-1.3.2/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/ee4e7e59a97ce98acdbcc196db0ca5c7/transformed/exifinterface-1.3.2/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/039b3ba2b9b0df597c4d543cce59a5a5/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/039b3ba2b9b0df597c4d543cce59a5a5/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/npl-weng/Desktop/untitled folder/OKE-RIDE-ANDROID/scanner/src/main/AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/07d1df5850bdbd22ecfdd943e0f8e7bd/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/07d1df5850bdbd22ecfdd943e0f8e7bd/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/2323e2d98fa103333d483247645d43f6/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:31:17-103
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:15:9-23:19
+MERGED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:10:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/35e2d53244908f6493d7ca5984a783df/transformed/jetified-play-services-mlkit-barcode-scanning-18.3.0/AndroidManifest.xml:13:17-120
+meta-data#com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar
+ADDED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/e92d26c230f78a6045c96dd7facc2c8c/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:13:17-124
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:10:13-78
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.9.0] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/92c3699cb5f76047e77c86f0409513d4/transformed/jetified-common-18.9.0/AndroidManifest.xml:21:17-120
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:25:22-76
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:26:22-64
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/138a6d6f6e4073e6a038dea4225ad79a/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/npl-weng/.gradle/caches/9.0-milestone-1/transforms/fd9c8ead2395d45cc47ed6b0d9db940d/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:33:13-132

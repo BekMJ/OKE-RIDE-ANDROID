@@ -1,0 +1,13 @@
+int attr implementationMode 0x7e010000
+int attr scaleType 0x7e010001
+int id compatible 0x7e020000
+int id fillCenter 0x7e020001
+int id fillEnd 0x7e020002
+int id fillStart 0x7e020003
+int id fitCenter 0x7e020004
+int id fitEnd 0x7e020005
+int id fitStart 0x7e020006
+int id performance 0x7e020007
+int[] styleable PreviewView { 0x7e010000, 0x7e010001 }
+int styleable PreviewView_implementationMode 0
+int styleable PreviewView_scaleType 1

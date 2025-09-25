@@ -10,6 +10,9 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.Modifier
 import androidx.compose.foundation.layout.padding
@@ -21,6 +24,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import com.okeride.android.ui.navigation.Routes
 import com.okeride.android.ui.screens.MapScreen
 import com.okeride.android.ui.screens.SettingsScreen
+import com.google.maps.android.compose.MapType
 
 private data class NavItem(
     val route: String,
@@ -35,6 +39,23 @@ fun MainScreen(onScanClick: () -> Unit) {
         NavItem(Routes.HOME, "Home", Icons.Filled.Home),
         NavItem(Routes.SETTINGS, "Settings", Icons.Filled.Settings)
     )
+
+    var mapType by remember { mutableStateOf(MapType.NORMAL) }
+
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val geoJson = remember {
+        runCatching {
+            context.resources.openRawResource(com.okeride.android.R.raw.golf_course_border)
+                .bufferedReader()
+                .use { it.readText() }
+        }.getOrNull()
+    }
+    val restrictionsGeoJson = remember {
+        runCatching {
+            val id = context.resources.getIdentifier("restriction_zones", "raw", context.packageName)
+            if (id != 0) context.resources.openRawResource(id).bufferedReader().use { it.readText() } else null
+        }.getOrNull()
+    }
 
     Scaffold(
         bottomBar = {
@@ -65,8 +86,8 @@ fun MainScreen(onScanClick: () -> Unit) {
             startDestination = Routes.HOME,
             modifier = Modifier.padding(paddingValues)
         ) {
-            composable(Routes.HOME) { MapScreen(onScanClick = onScanClick) }
-            composable(Routes.SETTINGS) { SettingsScreen() }
+            composable(Routes.HOME) { MapScreen(onScanClick = onScanClick, mapType = mapType, geoJson = geoJson, restrictionsGeoJson = restrictionsGeoJson) }
+            composable(Routes.SETTINGS) { SettingsScreen(mapType = mapType, onMapTypeChange = { mapType = it }) }
         }
     }
 }

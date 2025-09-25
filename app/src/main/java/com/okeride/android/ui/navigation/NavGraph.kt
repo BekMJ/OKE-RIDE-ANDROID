@@ -13,7 +13,6 @@ import com.google.firebase.ktx.Firebase
 import com.okeride.android.ui.MainScreen
 import com.okeride.android.ui.screens.LoginScreen
 import com.okeride.android.ui.screens.MapScreen
-import com.okeride.android.ui.screens.ScannerScreen
 import com.okeride.android.ui.screens.SignUpScreen
 import com.okeride.android.viewmodel.AuthViewModel
 import com.okeride.android.viewmodel.AuthState
@@ -26,11 +25,10 @@ object Routes {
     const val HOME = "home"
     const val SETTINGS = "settings"
     const val MAP = "map" // legacy
-    const val SCANNER = "scanner"
 }
 
 @Composable
-fun AppNavGraph(navController: NavHostController) {
+fun AppNavGraph(navController: NavHostController, onScanClick: () -> Unit = {}) {
     val authViewModel: AuthViewModel = viewModel(factory = AuthViewModelFactory())
 
     NavHost(navController = navController, startDestination = Routes.AUTH_GATE) {
@@ -106,11 +104,7 @@ fun AppNavGraph(navController: NavHostController) {
         }
 
         composable(Routes.MAIN) {
-            MainScreen(onScanClick = { navController.navigate(Routes.SCANNER) })
-        }
-
-        composable(Routes.SCANNER) {
-            ScannerScreen(onBack = { navController.popBackStack() })
+            MainScreen(onScanClick = onScanClick)
         }
     }
 }
